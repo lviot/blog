@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Posts on lolo42</title>
+    <link>https://example.org/posts/</link>
+    <description>Recent content in Posts on lolo42</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 19 Jan 2025 13:29:57 +0100</lastBuildDate>
+    <atom:link href="https://example.org/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>srdnlen CTF 2025 - k511 writeup</title>
+      <link>https://example.org/posts/writeup/</link>
+      <pubDate>Sun, 19 Jan 2025 13:29:57 +0100</pubDate>
+      <guid>https://example.org/posts/writeup/</guid>
+      <description>&lt;p&gt;Writeup on k511 challenge from srdnlen CTF 2025.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;preambule&#34;&gt;Preambule&lt;/h2&gt;&#xA;&lt;p&gt;This writeup will not deep dive into malloc internals. If you&amp;rsquo;re not familiar with those, I strongly recommend reading&#xA;resources as&#xA;&lt;a href=&#34;https://azeria-labs.com/heap-exploitation-part-1-understanding-the-glibc-heap-implementation/&#34;&gt;&lt;em&gt;Understanding the GLIBC Heap Implementation Part 1&lt;/em&gt;&lt;/a&gt; and&#xA;&lt;a href=&#34;https://azeria-labs.com/heap-exploitation-part-2-glibc-heap-free-bins/&#34;&gt;&lt;em&gt;Part 2&lt;/em&gt;&lt;/a&gt; first.&lt;/p&gt;&#xA;&lt;p&gt;It is a heap-based exploit, leveraging a &lt;em&gt;double-free&lt;/em&gt; vulnerability into &lt;em&gt;fastbin dup&lt;/em&gt; and &lt;em&gt;tcache poisoning&lt;/em&gt;.&#xA;I discovered while solving this challenge a way to achieve tcache poisoning without a &lt;em&gt;use-after-free&lt;/em&gt; primitive,&#xA;thanks to a fastbin optimization feature.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
